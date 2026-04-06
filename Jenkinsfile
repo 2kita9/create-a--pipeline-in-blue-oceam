@@ -3,7 +3,13 @@ pipeline {
   stages {
     stage('Build') {
       steps {
-        echo 'Jenkins Minute Pipeline'
+        echo 'build stage'
+      }
+    }
+
+    stage('Test') {
+      steps {
+        sh './jenkins/scripts/test.sh'
       }
     }
 
